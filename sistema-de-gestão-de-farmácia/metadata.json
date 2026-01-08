@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Gestão de Farmácia",
+  "description": "Uma aplicação web completa para gerenciar farmácias, incluindo controle de medicamentos, clientes, vendas e estoque, construída com React e TypeScript.",
+  "requestFramePermissions": []
+}
