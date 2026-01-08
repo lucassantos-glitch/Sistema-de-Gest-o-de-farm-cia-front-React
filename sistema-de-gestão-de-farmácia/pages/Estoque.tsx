@@ -85,6 +85,8 @@ const Estoque = () => {
             return;
         }
 
+        const endpoint = tipo === 'adicionar' ? '/estoque/entrada' : '/estoque/saida';
+        
         const payload = {
             medicamento: {
                 id: medicamento.id,
@@ -99,7 +101,7 @@ const Estoque = () => {
         };
 
         try {
-            await api.post(`/estoque/${tipo}`, payload);
+            await api.post(endpoint, payload);
             addNotification(`Estoque ${tipo === 'adicionar' ? 'adicionado' : 'removido'} com sucesso!`, 'success');
             // Refresh history usando helper centralizado
             const data = await fetchHistoricoByPaths(selectedMedicamentoId);
